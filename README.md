@@ -1,1 +1,1 @@
-# Stick-War-Legacy-Mod-APK
+# Stick-War-Saga-Mod-APK
